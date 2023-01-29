@@ -21,18 +21,30 @@ class ClassName{
 ---
 
 
-2. Embed parameters into strings by using the formatter f string literals.
->This will enable you to add in variables to your string without having to break up the literal as so:
+2. Instantiation of variables
+>Variables in JavaScript are defined either as let or var. The difference between the two is that *let* is a local instantiated variable which means it will be scoped to the current braced code. However, you can use *var* to instantiate something global, or at least that is scoped to the entire function regardless of scope.
+```JavaScript
+/*Code primarily sampled from below Reference.*/
+function var() {
+  var global = 1;   /*This variable is global in the function scope*/
+  {
+    var global = 2;  // same variable! -> Updates reference
+    console.log(global);  // 2
+  }
+  console.log(global);  // 2
+}
+
+function let() {
+  let local = 1; /*This variable is scoped to its braced code*/
+  {
+    let local = 2;  // different variable
+    console.log(local);  // 2
+  }
+  console.log(local);  // 1
+}
 ```
-HeadHall = [["Engineering", "Choice 1"], ["CS", "Choice 2"]]
-for i, package in enumerate(p_choices):
-    print(f"{i}: {HeadHall[0]} is {HeadHall[1]}")
-```
-The output of the above would be:
-```
-0: CS is Choice 1
-1: Engineering is Choice 2
-```
+* [_Variable Instantiation Reference_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
+
 ---
 
 3. How to use main()
@@ -45,5 +57,4 @@ if __name__ == "__main__":
   main()
 ```
 This will ensure that the main() function will be the first to run given that the calling process is the script itself and not an import.
-* [_Formatting Strings_](https://stackoverflow.com/questions/58233423/what-does-f-mean-before-a-string-in-python)
 * [_Configuring Main Function_](https://www.geeksforgeeks.org/python-main-function/)
