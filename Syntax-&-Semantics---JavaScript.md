@@ -1,11 +1,19 @@
 ## Some writing tips for JavaScript
 
 1. When working on creating a class, ensure you follow the below points:
->* Define the parent
->* Add functions of the parent
->* Override the outcome of the Parent Classes by defining a child with the parent as the object.
+>* Define the class
+>* Create the constructor for your instance variables
+>* Define your methods
 ```JavaScript
-
+class ClassName{
+  constructor(i1, i2/*add in your instance variable for the class*/){
+    this.i1 = i1 //instance variable 1
+    this.i2 = i2 //instance variable 2
+  }
+  method1(){
+    return this.i1 //return an instance variable of the class
+  }
+}
 ```
 * [_Classes_](https://www.w3schools.com/js/js_classes.asp)
 
