@@ -22,7 +22,7 @@ class ClassName{
 
 
 2. Instantiation of variables
->Variables in JavaScript are defined either as let or var. The difference between the two is that *let* is a local instantiated variable which means it will be scoped to the current braced code. However, you can use *var* to instantiate something global, or at least that is scoped to the entire function regardless of scope.
+>Variables in JavaScript are defined either as let or var. The difference between the two is that *let* is a locally instantiated variable which means it will be scoped to the current braced code. However, you can use *var* to instantiate something global, or at least that is scoped to the entire function regardless of bracing.
 ```JavaScript
 /*Code primarily sampled from below Reference.*/
 function var() {
