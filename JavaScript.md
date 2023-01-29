@@ -1,0 +1,5 @@
+# This is my JavaScript Journal
+#### [Syntax & Semantics](https://github.com/cbrew43/CS2613/wiki/Syntax-&-Semantics---JavaScript)
+#### [Supported Paradigms](https://github.com/cbrew43/CS2613/wiki/Supported-Paradigms---JavaScript)
+#### [Data Structures & Libraries](https://github.com/cbrew43/CS2613/wiki/Data-Structures-and-Libraries---JavaScript)
+#### [Under The Hood](https://github.com/cbrew43/CS2613/wiki/Under-The-Hood---JavaScript)
