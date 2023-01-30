@@ -73,3 +73,36 @@ return initial.toFixed(1)
 Output: 10.0
 ```
 * [_Casting toFixed()_](https://www.w3schools.com/jsref/jsref_tofixed.asp)
+
+---
+
+5. Inheritance
+> The below example will show you a basic parent-child relationship between Car and Model which was an example posted on the referenced work.
+```JavaScript
+class Car {
+  constructor(brand) {
+    this.carname = brand;
+  }
+  present() {
+    return 'I have a ' + this.carname;
+  }
+}
+
+class Model extends Car {
+  constructor(brand, mod) {
+    super(brand);
+    this.model = mod;
+  }
+  show() {
+    return this.present() + ', it is a ' + this.model;
+  }
+}
+
+let myCar = new Model("Ford", "Mustang");
+```
+##### By calling myCar.show():
+```bash
+I have a Ford, it is a Mustang
+```
+
+* [_Inheritance_](https://www.w3schools.com/js/js_class_inheritance.asp)
