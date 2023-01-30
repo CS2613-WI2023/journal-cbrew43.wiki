@@ -47,14 +47,29 @@ function let() {
 
 ---
 
-3. How to use main()
->To use a main function like in C, or the Driver call we all know and love from Java public static void main(String[] args), you should create a main() function definition:
+3. Template Strings
+> Template Strings are Strings enclosed by _`_ with embedded placeholders that are variables defined at runtime. This is useful for custom String output, and also diagnostics.
+```JavaScript
+/* This function will return 2 lines of formatted strings */
+function birthday_info(name, month, day, year, age){
+  let stringify = `${name}: (Birthday: ${month}/${day}/${year})
+  \tAge: ${age}`
+  return stringify
+}
 ```
-def main():
- print("Hello Driver!")
 
-if __name__ == "__main__":
-  main()
+* [_Template String Docs_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
+
+---
+
+4. Decimal Representations
+> You can cast a value to any number of decimal places you'd like by using the ```JavaScript toFixed()``` function call with the number of places as argument. (0 is the default value)
+
+```JavaScript
+let initial = 10
+return initial.toFixed(1)
 ```
-This will ensure that the main() function will be the first to run given that the calling process is the script itself and not an import.
-* [_Configuring Main Function_](https://www.geeksforgeeks.org/python-main-function/)
+```bash
+Output: 10.0
+```
+* [_Casting toFixed()_](https://www.w3schools.com/jsref/jsref_tofixed.asp)
