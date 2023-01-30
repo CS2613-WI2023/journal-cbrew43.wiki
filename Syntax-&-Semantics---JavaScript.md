@@ -6,7 +6,8 @@
 >* Define your methods
 ```JavaScript
 class ClassName{
-  constructor(i1, i2/*add in your instance variable for the class*/){
+  /*add in your instance variable for the class*/
+  constructor(i1, i2){
     this.i1 = i1 //instance variable 1
     this.i2 = i2 //instance variable 2
   }
