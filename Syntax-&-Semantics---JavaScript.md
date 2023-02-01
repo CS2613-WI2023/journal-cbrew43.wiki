@@ -107,3 +107,39 @@ I have a Ford, it is a Mustang
 ```
 
 * [_Inheritance_](https://www.w3schools.com/js/js_class_inheritance.asp)
+
+---
+
+6. For-Loops
+
+There are a few types of for-loops supported in JavaScript, we will talk about two of them:
+
+###### for-loop
+```JavaScript
+for (let i = 0; i < 5; i++) {
+  text += "The number is " + i + "<br>";
+}
+```
+Output:
+```bash
+The number is 0
+The number is 1
+The number is 2
+The number is 3
+The number is 4
+```
+
+###### for-in-loop
+```JavaScript
+const person = {first:"John", last:"Doe", age:25};
+let text = "";
+for (let x in person) {
+  text += person[x];
+}
+```
+Output:
+```bash
+John Doe 25
+```
+* [_for-loop example_](https://www.w3schools.com/js/js_loop_for.asp)
+* [_for-in-loop example_](https://www.w3schools.com/js/js_loop_forin.asp)
