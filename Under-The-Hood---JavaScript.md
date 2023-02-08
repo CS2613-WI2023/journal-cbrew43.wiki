@@ -29,3 +29,8 @@ server.listen(port, hostname, () => {
 ```
 
 [_NodeJS_](https://nodejs.dev/en/learn/)
+
+
+---
+
+Talk about Async! How does it work, what does it mean to leave the main thread, etc.
