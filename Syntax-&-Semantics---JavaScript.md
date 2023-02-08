@@ -166,3 +166,4 @@ doThings();
 This will then output in parallel the function calls of the async functions asyncThing1 and asyncThing2.
 
 * [_Async Calls_](https://www.learnwithjason.dev/blog/keep-async-await-from-blocking-execution)
+* [_Async Scoped_](https://www.geeksforgeeks.org/how-to-delay-a-loop-in-javascript-using-async-await-with-promise/)
