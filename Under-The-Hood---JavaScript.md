@@ -32,5 +32,3 @@ server.listen(port, hostname, () => {
 
 
 ---
-
-Talk about Async! How does it work, what does it mean to leave the main thread, etc.
