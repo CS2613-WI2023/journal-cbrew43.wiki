@@ -4,7 +4,7 @@
 
 ## [JavaScript](https://github.com/CS2613-WI2023/journal-cbrew43/wiki/JavaScript)
 
-## Racket
+## [Racket](https://github.com/CS2613-WI2023/journal-cbrew43/wiki/Racket)
 
 ## Matlab/Octave
 
