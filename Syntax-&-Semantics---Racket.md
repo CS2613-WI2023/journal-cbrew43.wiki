@@ -20,16 +20,32 @@ Fig. 1.1
 
 2. The let statement
 > Working with let statements will enable you to do local bindings for processing (which will come in handy when working with lists/recursion)
+---
+* let
+Work with values that are in the local definition
 ```Racket
-(let ([me "Bob"]
-        [myself "Robert"]
-        [I "Bobby"])
-    (list me myself I))
+(define (checker p1 p2)
+  (let ([p12 (hc-append p1 p2)]
+        [p21 (hc-append p2 p1)])
+    (vc-append p12 p21)))
 ```
-```bash
-This will list:
-'("Bob" "Robert" "Bobby")
+```Racket
+Calling it:
+> (checker(colorize(square 25) "red")
+          (colorize(square 25) "black"))
 ```
+
+Output: 
+
+![letCheckerpattern](https://user-images.githubusercontent.com/94759915/220645411-268cc9f3-d429-484c-82ad-a211ce8c5540.png)
+
+---
+* let*
+This can work with variables defined in previous definitions
+```Racket
+
+```
+
 * [_let bindings_](https://docs.racket-lang.org/guide/let.html)
 
 
