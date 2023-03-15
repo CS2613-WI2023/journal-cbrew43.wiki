@@ -41,15 +41,50 @@ Output:
 ![letCheckerpattern](https://user-images.githubusercontent.com/94759915/220645411-268cc9f3-d429-484c-82ad-a211ce8c5540.png)
 
 ---
-* #### let*
-
-This can work with variables defined in previous definitions
-```Racket
-
-```
-
 * [_let bindings_](https://docs.racket-lang.org/quick/index.html)
 
 
 ---
+3. fundamental knowledge
+Racket is processed from left to right with only the requirement of exterior parenthesis to denote the function being called.
+
+A simple example of this would be something like this:
+```Racket
+(iterator filename) ;will call an iterator function with a filename
+```
+(It can get a little messy, but hey, this is why it's called beautiful racket!)
+```Racket
+;Don't worry about it....
+(/ (* (expt -1 k-val) (expt z-val (+ (* 2 k-val) 1))) (factorial (+ (* 2 k-val) 1)))
+```
+
+---
+
+3. Conditionals
+>In racket there are two kinds of conditionals, ones you'll use all the time and ones you won't!
+
+* #### Working with cond!
+> Cond is a conditional chain much like the switch statement in Java. It will have a sequence of cases in which it will identify a match, and if no match, will hit the else default.
+```Racket
+;sequence of conditionals
+(cond 
+    (cond[(string=? string1 "hello!")
+       (printf"~a\n" string1)]
+       [(and (string=? string1 "goodbye") something-else)
+       (printf"Sure...\n" )]
+       [empty? line)
+       (printf"Nothing there...\n")]
+       [else
+        (printf"All cases did not match!\n")])
+```
+> The if statement is useful for very little, but here's an example.
+```Racket
+;this will check the value of k, if it is 0, return true, otherwise return false
+(define (true-or-false k)
+  (if (= 0 k)
+      #t
+      #f)
+  )
+
+```
 
