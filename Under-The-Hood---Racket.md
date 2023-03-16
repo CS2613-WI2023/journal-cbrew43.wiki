@@ -7,6 +7,9 @@
 ## Value allocation
 > Data is allocated procedurally in Racket
 ```Racket
-
+;defining executable function
+(define (extract str)
+  (substring str 4 7))
 ```
+
 ---
