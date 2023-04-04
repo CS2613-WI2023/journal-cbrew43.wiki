@@ -18,3 +18,4 @@ Fig. 1.1
 </p>
   <p align="center" style="font-style: italic; font-size: 0.8em; font-weight: bold;">As you can see, the live scripts enable you to make more concentrated scripts which enable more explanatory elements within the actual code.<br>The Scripts are best for automation and task reduction.</p>
 
+* [_Differences in scripting methods_](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-live-script-or-function.html)
