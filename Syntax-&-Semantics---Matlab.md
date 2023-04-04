@@ -1,4 +1,4 @@
-## Some writing tips for Racket
+## Some writing tips for Matlab
 
 1. The IDE
 > Matlab has its own Integrated Development Environment known by its release cycle. The current that I am using is R2023a. This software will give you the following abilities:
@@ -10,10 +10,11 @@
 Fig. 1.0
 </p>
 
-![DrRacketInteractions](https://user-images.githubusercontent.com/94759915/220639059-8991fd32-7e43-4679-a509-12daad05eed0.png)
+> This will allow you to create larger scripts to handle processes which are more robust
+
+![Live Scripts](https://user-images.githubusercontent.com/94759915/229877943-d5c7e6cc-7ba4-4c21-8010-84ba59368d98.png)
 <p align="center">
 Fig. 1.1
 </p>
-
-* [_let bindings_](https://docs.racket-lang.org/guide/let.html)
+  <p align="center" style="font-style: italic; font-size: 0.8em; font-weight: bold;">As you can see, the live scripts enable you to make more concentrated scripts which enable more explanatory elements within the actual code.<br>The Scripts are best for automation and task reduction.</p>
 
